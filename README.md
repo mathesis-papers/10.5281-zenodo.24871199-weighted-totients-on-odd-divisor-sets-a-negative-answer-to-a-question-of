@@ -5,13 +5,15 @@
 We give a negative answer to McCormack and Zelinsky's Question 34 (arXiv:2312.11661v4, §4, p. 15). For every odd positive integer n and every set S of positive divisors of n containing 1 and summing to 2n, their totient weights satisfy C(S,n) − A(S,n) > log(2)/32, without a primitive non-deficiency hypothesis.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24871200](https://doi.org/10.5281/zenodo.24871200)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24871199](https://doi.org/10.5281/zenodo.24871199)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [mccormack-zelinsky-2023-question-34](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mccormack-zelinsky-2023-question-34?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Weighted totients on odd divisor sets: a negative answer to a question of McCormack and Zelinsky. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mccormack-zelinsky-2023-question-34?version=2
+Haobo Ma, Wenlin Zhang (2026). Weighted totients on odd divisor sets: a negative answer to a question of McCormack and Zelinsky. Mathesis, version 2. https://doi.org/10.5281/zenodo.24871200
 
 ## Statement progress
 
