@@ -1,0 +1,15 @@
+{
+  "id": "mccormack-zelinsky-2023-question-34",
+  "revision": 2,
+  "problem_ids": ["mccormack-zelinsky-2023-question-34"],
+  "topic": "McCormack and Zelinsky's Question 34 on weighted totient inequalities for odd pseudoperfect divisor sets",
+  "title": "Weighted totients on odd divisor sets: a negative answer to a question of McCormack and Zelinsky",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We give a negative answer to McCormack and Zelinsky's Question 34 (arXiv:2312.11661v4, §4, p. 15). For every odd positive integer n and every set S of positive divisors of n containing 1 and summing to 2n, their totient weights satisfy C(S,n) − A(S,n) > log(2)/32, without a primitive non-deficiency hypothesis.",
+  "summary": "A written proof bounds the gap using the five odd integers e > 1 with phi(e) < 10. The Lean declarations odd_weight_reverse and result prove A(S,n) < C(S,n) and the negation of the posed existence statement, respectively.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Arith/Abundancy/McCormackZelinskyQuestion34.lean"
+}

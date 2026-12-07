@@ -1,0 +1,66 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 50186,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "dade532c77743603bc9a6d3cfe8e57f5a783b86418484b8bdf614cddf9978c9e",
+      "sha256": "dade532c77743603bc9a6d3cfe8e57f5a783b86418484b8bdf614cddf9978c9e"
+    },
+    "source": {
+      "bytes": 5058,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "185f82d868f7005051ac1316d226656b01bff98828ca0bdc6b2e49f656b910b9",
+      "sha256": "185f82d868f7005051ac1316d226656b01bff98828ca0bdc6b2e49f656b910b9"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We give a negative answer to McCormack and Zelinsky's Question 34 (arXiv:2312.11661v4, §4, p. 15). For every odd positive integer n and every set S of positive divisors of n containing 1 and summing to 2n, their totient weights satisfy C(S,n) − A(S,n) > log(2)/32, without a primitive non-deficiency hypothesis.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": null,
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 50186,
+      "sha256": "dade532c77743603bc9a6d3cfe8e57f5a783b86418484b8bdf614cddf9978c9e",
+      "url": "/api/v1/collected-papers/mccormack-zelinsky-2023-question-34/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-06T20:01:16.623197301Z",
+    "record": "mccormack-zelinsky-2023-question-34",
+    "repository_name": "10.5281-zenodo.24871199-weighted-totients-on-odd-divisor-sets-a-negative-answer-to-a-question-of",
+    "source": {
+      "bytes": 5058,
+      "sha256": "185f82d868f7005051ac1316d226656b01bff98828ca0bdc6b2e49f656b910b9",
+      "url": "/api/v1/collected-papers/mccormack-zelinsky-2023-question-34/files/source?version=2"
+    },
+    "title": "Weighted totients on odd divisor sets: a negative answer to a question of McCormack and Zelinsky",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-06T20:01:16.623197301Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "mccormack-zelinsky-2023-question-34"
+  }
+}

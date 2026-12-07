@@ -1,0 +1,132 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Weighted totients on odd divisor sets: a negative answer to a question of McCormack and Zelinsky},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Odd divisor sets and weighted totient inequalities; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Weighted totients on odd divisor sets:\\
+a negative answer to a question of McCormack and Zelinsky}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\
+\small ChronoAI Pte Ltd, Singapore}
+\date{5 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+McCormack and Zelinsky's Question~34 (arXiv:2312.11661v4,
+\S 4, p.~15 \cite{mz}) has a negative answer: for every odd positive
+integer $n$ and every set $S$ of positive divisors of $n$ containing~$1$
+and summing to $2n$, their totient weights satisfy
+$C(S,n)-A(S,n)>\tfrac{1}{32}\log 2$. The result does not require
+primitive non-deficiency. The term indexed by~$1$ gives a lower bound for
+$C$. The five odd integers $e>1$ with $\varphi(e)<10$ give an upper bound
+for $A$.
+\end{abstract}
+
+\section{Weighted totient sums}
+Write $\varphi$ for Euler's totient and use natural logarithms. For a
+set $S$ of positive divisors of $n$, McCormack and Zelinsky define
+\cite[eqs.~(12) and (14)]{mz}
+\[
+ A(S,n)=\sum_{d\in S}\frac{d}{2n}\log\varphi(d),\qquad
+ C(S,n)=\log\!\left(\sum_{d\in S}\frac{\varphi(n/d)}{2d}\right).
+\]
+Their Question~34 asks for an odd primitive non-deficient $n$ and such a
+set $S$ with $1\in S$, $\sum_{d\in S}d=2n$ and $A(S,n)>C(S,n)$.
+Here primitive non-deficient means $\sigma(n)\ge 2n$ but $\sigma(d)<2d$
+for every positive proper divisor $d$ of $n$, where $\sigma$ is the
+sum-of-divisors function. Adding $n$ to a set of proper divisors summing to
+$n$ gives the convention used here. The paper obtains $A\le C$ for sets
+closed under $d\mapsto n/d$ by weighted AM--GM. The following proof does
+not need that closure.
+
+\begin{theorem}\label{thm:main}
+Let $n$ be a positive odd integer and let $S$ be a set of positive divisors
+of $n$ such that $1\in S$ and $\sum_{d\in S}d=2n$. Then
+\[
+ C(S,n)-A(S,n)>\frac{\log 2}{32}.
+\]
+In particular, the example sought in Question~34 does not exist.
+\end{theorem}
+
+\begin{proof}
+The term $d=1$ in the sum defining $C$ is $\varphi(n)/2$. Since $1<2n$,
+the sum condition forces another divisor in $S$, whose term is positive.
+Consequently $C(S,n)>\log(\varphi(n)/2)$.
+
+For positive integers $d$ and $e$, the product formula for the totient
+gives
+\[
+ \frac{\varphi(de)}{\varphi(d)\varphi(e)}
+   = \prod_{p\mid\gcd(d,e)}\frac{p}{p-1}\ge 1,
+\]
+where the product is over primes. Thus for $e=n/d$ we have
+$\log\varphi(d)\le\log\varphi(n)-\log\varphi(e)$. The complement map is
+injective, so $T=\{n/d:d\in S\}$ is a set of odd positive integers with
+$\sum_{e\in T}1/e=2$. Since $d/(2n)=1/(2e)$, we obtain
+\begin{equation}\label{eq:upper}
+ A(S,n)\le \log\varphi(n)-\frac12\sum_{e\in T}\frac{\log\varphi(e)}{e}.
+\end{equation}
+
+To bound the sum, classify the odd $e>1$ with $\varphi(e)<10$.
+Among integers with at least two distinct odd prime factors, only $15$
+qualifies: a prime pair other than $3,5$ contributes at least
+$(3-1)(7-1)=12$, and increasing either exponent of $3$ or $5$ multiplies
+$\varphi(15)=8$ by at least~$3$. For a single prime power $p^a$, the formula
+$\varphi(p^a)=p^{a-1}(p-1)$ forces $p\in\{3,5,7\}$, with $a\le 2$ for
+$p=3$ and $a=1$ otherwise. Thus $E=\{3,5,7,9,15\}$, with totients
+$2,4,6,6,8$, respectively.
+
+Since $1$ contributes at most one unit of reciprocal mass and
+$\log\varphi(1)=0$, the mass on $e>1$ is at least one. Bound each
+$\log\varphi(e)$ on $e>1$ by $\log 10$ minus its shortfall if it belongs to
+$E$. Subtracting the shortfall for all of $E$ can only lower the bound:
+\begin{align*}
+ \sum_{e\in T}\frac{\log\varphi(e)}e
+ &\ge \log 10-\sum_{e\in E}\frac{\log 10-\log\varphi(e)}e\\
+ &=\frac{\log 2}{3}+\frac{\log 4}{5}
+   +\left(\frac17+\frac19\right)\log 6+\frac{\log 8}{15}
+   +\frac{46}{315}\log 10\\
+ &=\frac{420\log 2+80\log 3+46\log 5}{315}.
+\end{align*}
+The comparisons $3^7>2^{11}$ and $5^7>2^{16}$ bound the numerator below
+by $(420+80\cdot11/7+46\cdot16/7)\log 2$. Combining the resulting strict
+bound in \eqref{eq:upper} with $C(S,n)>\log(\varphi(n)/2)$ gives
+\[
+ C(S,n)-A(S,n)>\frac{73}{2205}\log 2>\frac{\log 2}{32}.
+\]
+\end{proof}
+
+\paragraph{Lean statements.}
+In the pinned \href{https://raw.githubusercontent.com/the-omega-institute/trureturing/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Arith/Abundancy/McCormackZelinskyQuestion34.lean}{Lean file},
+\texttt{odd\_weight\_reverse} proves $A(S,n)<C(S,n)$ under the hypotheses
+of Theorem~\ref{thm:main}, and \texttt{result} proves the negative answer to
+Question~34. The quantitative gap is proved above; the accompanying
+Python script checks the finite arithmetic in that proof.
+
+\begin{thebibliography}{9}
+\bibitem{mz} T. McCormack and J. Zelinsky,
+\emph{Weighted Versions of the Arithmetic-Mean-Geometric Mean Inequality
+and Zaremba's Function}, \href{https://arxiv.org/abs/2312.11661v4}{arXiv:2312.11661v4},
+2026 (first posted 2023).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

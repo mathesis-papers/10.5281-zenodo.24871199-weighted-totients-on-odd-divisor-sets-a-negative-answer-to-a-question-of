@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:mccormack-zelinsky-2023-question-34:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": null,
+      "lineage": "collected:mccormack-zelinsky-2023-question-34:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "mccormack-zelinsky-2023-question-34",
+      "scope": "in_scope",
+      "statement": "Let $n$ be a positive odd integer and let $S$ be a set of positive divisors\nof $n$ such that $1\\in S$ and $\\sum_{d\\in S}d=2n$. Then\n\\[\n C(S,n)-A(S,n)>\\frac{\\log 2}{32}.\n\\]\nIn particular, the example sought in Question~34 does not exist.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Weighted totients on odd divisor sets: a negative answer to a question of McCormack and Zelinsky",
+      "toolchain": null,
+      "version": 2,
+      "work": "mccormack-zelinsky-2023-question-34"
+    }
+  ]
+}
